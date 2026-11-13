@@ -1,0 +1,14 @@
+{
+  "version": "2.1.0",
+  "date": "2026-11-13",
+  "notes": [
+    "新增「检查更新」：窗口右上角一键查询 GitHub 上的最新版本",
+    "下载后校验 SHA-256 与文件头，自动备份旧版 (.old) 并替换，可一键重启",
+    "帮助文档新增「检查更新」章节；PE 版本资源同步升级为 2.1.0.0"
+  ],
+  "file": "照片自动命名.exe",
+  "url": "https://raw.githubusercontent.com/yzq0906/Photo/main/%E7%85%A7%E7%89%87%E8%87%AA%E5%8A%A8%E5%91%BD%E5%90%8D.exe",
+  "sha256": "0d434f8d133b9b6d85e77109b6bb3202fd483983bf4163aa9fbfb91157928814",
+  "size": 19329170,
+  "repo": "https://github.com/yzq0906/Photo"
+}

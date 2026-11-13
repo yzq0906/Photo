@@ -1,0 +1,6 @@
+# 更新器产生的临时文件与旧版备份
+*.old
+~photo_renamer_update.tmp
+__pycache__/
+*.pyc
+.DS_Store
