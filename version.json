@@ -1,13 +1,13 @@
 {
-  "version": "2.8.1",
+  "version": "2.8.2",
   "date": "2026-11-30",
   "notes": [
-    "修正：不再生成启动诊断文件",
-    "崩溃日志仍保留用于故障排查"
+    "修正：导出 PDF 相册时不再导出日志文件，运行日志仅在程序内显示",
+    "新增：全屏状态右上角提供最小化、最大化/还原、关闭按钮"
   ],
   "file": "照片自动命名.exe",
   "url": "https://raw.githubusercontent.com/yzq0906/Photo/main/%E7%85%A7%E7%89%87%E8%87%AA%E5%8A%A8%E5%91%BD%E5%90%8D.exe",
-  "sha256": "31dd32bfaf71758b31624c852d9dc386f6c622702646fe19301f173bf2f2ab15",
-  "size": 40665818,
+  "sha256": "4b4eeb3824c269738e1aac1ec5080271f4562008d6095b4c8052607551e49a2f",
+  "size": 40667217,
   "repo": "https://github.com/yzq0906/Photo"
 }
