@@ -1,17 +1,18 @@
 {
   "version": "2.7.0",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "notes": [
     "新增：任务队列（保存/加载/执行多个命名任务）",
     "新增：多步撤销/重做（最多30步）与文件完整性校验",
     "新增：语音播报进度、PDF相册导出、使用统计",
     "新增：EXIF方向自动纠正、磁盘空间预警、跟随系统主题",
     "新增：HEIC/RAW 格式支持（iPhone HEIC 与相机 RAW）",
+    "修正：帮助文档中的撤销说明同步为多步撤销/重做",
     "注意：EXE 体积增至约 40MB（含 HEIC/RAW 解码库）"
   ],
   "file": "照片自动命名.exe",
   "url": "https://raw.githubusercontent.com/yzq0906/Photo/main/%E7%85%A7%E7%89%87%E8%87%AA%E5%8A%A8%E5%91%BD%E5%90%8D.exe",
-  "sha256": "2c0fe08b17cee88bbc1b1fa804674bc0ad61151809e4ec294dc97486ca988da1",
-  "size": 40659976,
+  "sha256": "106569ac70c77eaa3eb8dbdf7955831a1befee4eccdfec875a6c06da49fea7c4",
+  "size": 40661205,
   "repo": "https://github.com/yzq0906/Photo"
 }
