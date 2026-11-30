@@ -1,14 +1,13 @@
 {
-  "version": "2.9.2",
+  "version": "2.9.3",
   "date": "2026-11-30",
   "notes": [
-    "进度条颜色改为绿色",
-    "精简 PDF 导出成功弹窗：去掉冗长路径，缩小窗口与按钮",
-    "修复导出弹窗过大过长的问题"
+    "移除 PDF 导出时的绿色进度窗口，进度改由底部总进度条显示",
+    "保留导出成功弹窗与孔号命名，其他功能不变"
   ],
   "file": "照片自动命名.exe",
   "url": "https://raw.githubusercontent.com/yzq0906/Photo/main/%E7%85%A7%E7%89%87%E8%87%AA%E5%8A%A8%E5%91%BD%E5%90%8D.exe",
-  "sha256": "4080788495419338aeae6481508d2c8bfe6be2c74af7f21153fc5d5871b0ae0b",
-  "size": 40682474,
+  "sha256": "61c913c07b1415a4812548ec3d56d74ff4e076cc755038069c9ea0d37dda49b0",
+  "size": 40680920,
   "repo": "https://github.com/yzq0906/Photo"
 }
