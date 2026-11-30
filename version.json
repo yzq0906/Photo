@@ -1,14 +1,14 @@
 {
-  "version": "2.9.1",
+  "version": "2.9.2",
   "date": "2026-11-30",
   "notes": [
-    "PDF 相册默认文件名改为取设置区的孔号（无孔号时用日期）",
-    "导出 PDF 时显示进度窗口，实时显示处理张数",
-    "导出完成后弹窗提示，可直接打开 PDF 或其所在文件夹"
+    "进度条颜色改为绿色",
+    "精简 PDF 导出成功弹窗：去掉冗长路径，缩小窗口与按钮",
+    "修复导出弹窗过大过长的问题"
   ],
   "file": "照片自动命名.exe",
   "url": "https://raw.githubusercontent.com/yzq0906/Photo/main/%E7%85%A7%E7%89%87%E8%87%AA%E5%8A%A8%E5%91%BD%E5%90%8D.exe",
-  "sha256": "9e9a146ae81fc2587a30a8d09e3276069f30c3e07d0daf7d38eb69c3f8d3aa3f",
-  "size": 40681558,
+  "sha256": "4080788495419338aeae6481508d2c8bfe6be2c74af7f21153fc5d5871b0ae0b",
+  "size": 40682474,
   "repo": "https://github.com/yzq0906/Photo"
 }
